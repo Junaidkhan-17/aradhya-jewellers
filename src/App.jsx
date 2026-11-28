@@ -13,7 +13,7 @@ import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import TopBar from "./components/TopBar/TopBar/TopBar";
+import TopBar from "./components/TopBar/TopBar";
 import Navbar from "./components/Navbar/Navbar";
 import Hero from "./components/Hero/Hero";
 import Category from "./components/Category/Category";
